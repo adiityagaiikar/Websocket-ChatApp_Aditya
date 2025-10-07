@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "b_qgVZrN07fJOLgtv8nWE",
+      "username": "ad",
+      "password": "$2a$08$yVlZURbYuD3Yj9qCGhmDye2mWCXsDqufmwu2plJuF/MDZXDLacVW."
+    },
+    {
+      "id": "zwtkwAeF_iyaCqBoJrYV3",
+      "username": "aditya",
+      "password": "$2a$08$lCf/ENqR8Qn/crFq8UknB.JxpPZ4WEMgjOKSbPfDsoPY39XSN.lxy"
+    },
+    {
+      "id": "IXcBQs386KnMAQRujnCD2",
+      "username": "Aditya Gaikar",
+      "password": "$2a$08$Tt.AdYYQtvppPYnlXxOGbe7y7QEjXHjvtRJRgI0C8qL9uzFNX8sDK"
+    },
+    {
+      "id": "9ziY0VlWhNqXcXBGSMC5L",
+      "username": "aditya123",
+      "password": "$2a$10$WF12oZMsYoSLuTaY3Q1KY.vCEcX8zaN7TxHqqebSlakErUkfu8V3G"
+    },
+    {
+      "id": "8kHLyC6far6_9JCXFfCps",
+      "username": "Aditya Gaikar123",
+      "password": "$2a$10$B6aigsAzwfnpvoVXg.R5nOzN2N1SHuVG0rU4EFvD711zOfabKqqwK"
+    },
+    {
+      "id": "1qG834IGK63GYn7B0UdcZ",
+      "username": "rohan",
+      "password": "$2a$10$qBpqSXgPSFMmgw4UdMpkLeZty63LM4IiRJo6i40vUU6BYy/ygSQLW"
+    },
+    {
+      "id": "DfmNuvTa77xPgr6OU4omW",
+      "username": "adityagaikar",
+      "password": "$2a$10$9IPkGLahvVr/t8F9uTtb.OfuotZhF6iMZFy0du0SovB5IHwjnx4ly"
+    },
+    {
+      "id": "OqUOkuEM02DMP4ieU1fjE",
+      "username": "Aditya111",
+      "password": "$2a$10$yfR1fXmbPlvLNhtBgrTXp.GdMr3CXtuBBHD23t3TKk3jzNhpRRdvq"
+    },
+    {
+      "id": "_W_NJ1ZLXJqKnIDTPzngY",
+      "username": "Annish Mundhe",
+      "password": "$2a$10$8tHJcgaCGXqbHzVl1PCSOe5yPC6k9Nr1CIroKK7OwCOeP8EzjUlaK"
+    },
+    {
+      "id": "SEmxXa6Ceoupvcxqp17E5",
+      "username": "HarshKumar",
+      "password": "$2a$10$bhy.gp/NM8iqFOn8cfWQkuvE5S3o10kBRbFze2xjWD6ppA6kGpfre"
+    }
+  ],
+  "messages": [
+    {
+      "id": "Tnw8NL-mN3ZC3Sda8whP2",
+      "chatId": "DfmNuvTa77xPgr6OU4omW::OqUOkuEM02DMP4ieU1fjE",
+      "from": "DfmNuvTa77xPgr6OU4omW",
+      "to": "OqUOkuEM02DMP4ieU1fjE",
+      "text": "heyy aditya",
+      "createdAt": 1759849563230,
+      "delivered": false,
+      "seen": true
+    },
+    {
+      "id": "ea9N567p0m-I2UtXcKvbJ",
+      "chatId": "DfmNuvTa77xPgr6OU4omW::OqUOkuEM02DMP4ieU1fjE",
+      "from": "OqUOkuEM02DMP4ieU1fjE",
+      "to": "DfmNuvTa77xPgr6OU4omW",
+      "text": "heyy aditya whats up",
+      "createdAt": 1759849594676,
+      "delivered": false,
+      "seen": false
+    }
+  ]
+}
